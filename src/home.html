@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ru">
+    @@include('html/_head.htm',{ "title":"Главная" })
+
+    <body class="transition_disabled">
+        <div class="wrapper">
+            @@include('html/_header.htm',{})
+            <main class="page">
+                <!-- hero -->
+                <section data-watch="navigator" data-watch-threshold="0.5" class="hero">
+                    <div class="hero__container">
+                        <div class="hero__content">
+                            <h1 class="hero__title h1" data-aos="fade-up"><span class="accent-text">Lorem ipsum</span> dolor sit ametconsectetur <span class="accent-text">adipiscing</span></h1>
+                            <div class="hero__list-wrapper" data-aos="fade-up" data-aos-delay="300">
+                                <div class="hero__list-title">At vero eos et accusamus et iusto odio dignissimos ducimus!</div>
+                                <ul class="hero__list">
+                                    <li class="hero__list-item">Totam rem aperiam eaque ipsa</li>
+                                    <li class="hero__list-item">Sit voluptatem accusantium doloremque laudantium</li>
+                                    <li class="hero__list-item">Sed ut perspiciatis, unde omnis iste natus error</li>
+                                </ul>
+                            </div>
+                            <div class="hero__actions" data-aos="fade-up" data-aos-delay="600">
+                                <a href="#" data-goto=".order" data-goto-header class="hero__actions-btn btn btn--accent">Заказать</a>
+                                <a href="#" data-goto=".order" data-goto-header class="hero__actions-btn btn btn--secondary">Подробнее</a>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- hero end -->
+
+                <!-- order -->
+                <section data-watch="navigator" data-watch-threshold="0.5" class="order">
+                    <div class="order__container">
+                        <div class="order__grid">
+                            <div class="order__title-wrapper" data-aos="fade-up">
+                                <h2 class="order__title h2">Оформление&nbsp;&nbsp;<span class="accent-text">Заказа</span></h2>
+                                <div class="order__subtitle">Перед заполнением формы ознакомьтесь с нашей схемой работы!</div>
+                            </div>
+                            <div class="order__steps" data-aos="fade-up" data-aos-delay="300">
+                                <div class="order__steps-item step">
+                                    <div class="step__icon-wrapper">
+                                        <img src="img/icons/icon-search.svg" width="55" height="55" class="step__icon" alt="Иконка" />
+                                    </div>
+                                    <div class="step__text">Lorem ipsum dolor sit amet</div>
+                                </div>
+                                <div class="order__steps-item step">
+                                    <div class="step__icon-wrapper">
+                                        <img src="img/icons/icon-percent.svg" width="55" height="55" class="step__icon" alt="Иконка" />
+                                    </div>
+                                    <div class="step__text">Сonsecteturadipiscing elit</div>
+                                </div>
+                                <div class="order__steps-item step">
+                                    <div class="step__icon-wrapper">
+                                        <img src="img/icons/icon-file.svg" width="55" height="55" class="step__icon" alt="Иконка" />
+                                    </div>
+                                    <div class="step__text">Sed do eiusmod tempor</div>
+                                </div>
+                                <div class="order__steps-item step">
+                                    <div class="step__icon-wrapper">
+                                        <img src="img/icons/icon-message.svg" width="55" height="55" class="step__icon" alt="Иконка" />
+                                    </div>
+                                    <div class="step__text">Esse cillum dolore eu fugiat</div>
+                                </div>
+                                <div class="order__steps-item step">
+                                    <div class="step__icon-wrapper">
+                                        <img src="img/icons/icon-money.svg" width="55" height="55" class="step__icon" alt="Иконка" />
+                                    </div>
+                                    <div class="step__text">Excepteur sint occaecat cupidatat non proident</div>
+                                </div>
+                            </div>
+                            <form action="" data-dev class="order__form" data-aos="fade-up" data-aos-delay="600">
+                                <div class="order__form-grid">
+                                    <select name="type" data-class-modif="form" data-scroll="160" data-speed="0">
+                                        <option value="" selected>Выберите тип системы</option>
+                                        <option value="1">Sed ut perspiciatis</option>
+                                        <option value="2">Nemo enim ipsam</option>
+                                        <option value="3">Et harum quidem</option>
+                                        <option value="4">Temporibus autem</option>
+                                        <option value="5">Itaque earum rerum</option>
+                                        <option value="6">Totam rem aperiam</option>
+                                        <option value="7">Sit voluptatem accusantium</option>
+                                        <option value="8">Sed ut perspiciatis</option>
+                                    </select>
+                                    <input autocomplete="off" data-required type="text" name="email" placeholder="Ваш e-mail" class="order__form-input input" />
+                                    <input autocomplete="off" data-required type="text" name="name" placeholder="Ваше имя" class="order__form-input input" />
+                                </div>
+                                <div class="order__form-grid">
+                                    <div class="order__form-range">
+                                        <div class="order__form-range-head">
+                                            <div class="order__form-range-title">Sed ut perspiciatis, unde omnis iste natus</div>
+                                            <div data-range-value class="order__form-range-value"></div>
+                                        </div>
+                                        <div data-range class="order__form-range-action"></div>
+                                    </div>
+                                    <input type="file" id="file" name="filename" style="display: none" />
+                                    <label for="file" class="order__form-file-btn btn btn--secondary btn--file"> Прикрепить файл </label>
+                                </div>
+                                <div class="order__form-grid">
+                                    <button type="submit" class="order__form-btn btn btn--accent">Отправить</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+                <!-- order end -->
+            </main>
+            @@include('html/_footer.htm',{})
+        </div>
+        @@include('html/_popup.htm',{}) @@include('html/_js.htm',{})
+    </body>
+</html>

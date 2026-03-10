@@ -1,0 +1,52 @@
+//<INPUT>
+// Снипет (HTML): inp
+input[type='text'],
+input[type='email'],
+input[type='tel'],
+textarea {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  outline: none;
+}
+
+.input {
+  display: block;
+  width: 100%;
+  min-height: rem(48);
+  padding: rem(12) rem(9) rem(8);
+  border: rem(1) solid $white;
+  border-radius: rem(3);
+  background-color: rgba($color: $white, $alpha: 0.85);
+  font-size: rem(18);
+  line-height: math.div(24, 18);
+  color: $bgSectDark;
+
+  &::placeholder {
+    color: $bgSectDark;
+
+    ._form-error & {
+      color: rgb(219, 0, 0);
+    }
+  }
+
+  @media (max-width: $mobile) {
+    font-size: rem(16);
+  }
+
+  &._form-focus {
+    border-color: $white;
+
+    &::placeholder {
+      color: $bgSectDark;
+    }
+  }
+
+  &._form-error {
+    border-color: rgb(219, 0, 0);
+  }
+}
+textarea.input {
+  resize: none;
+  padding: 0px 0px;
+}

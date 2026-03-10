@@ -1,0 +1,172 @@
+//====================================================================================================
+.header {
+  position: fixed;
+  z-index: 1000;
+  width: 100%;
+  background-color: rgba($color: $bgDark, $alpha: 0.9);
+  // .header__container
+  &__container {
+  }
+  // .header__grid
+  &__grid {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    column-gap: rem(30);
+    min-height: rem(100);
+    @media (max-width: $laptop) {
+      min-height: rem(80);
+    }
+    @media (max-width: $tablet2) {
+      min-height: rem(60);
+    }
+  }
+  // .header__logo
+  &__logo {
+    position: relative;
+    z-index: 1;
+    margin-left: rem(2);
+    @media (max-width: $tablet2) {
+      max-width: rem(200);
+    }
+    @media (max-width: $mobileSmall) {
+      max-width: rem(180);
+    }
+  }
+  // .header__logo-img
+  &__logo-img {
+    width: 100%;
+  }
+  // .header__menu
+  &__menu {
+    padding-top: rem(4);
+    @media (max-width: $mobile) {
+      padding-top: 0;
+    }
+  }
+}
+.menu {
+  // .menu__icon
+  &__icon {
+    @media (min-width: $mobile) {
+      display: none;
+    }
+  }
+  // .menu__body
+  &__body {
+    @media (max-width: $mobile) {
+      position: fixed;
+      top: rem(60);
+      left: 0;
+      height: 100%;
+      width: 100%;
+      max-width: rem(360);
+      transform: translateX(-100%);
+      padding: rem(40) rem(15) rem(10);
+      background-color: rgba($color: $bgDark, $alpha: 0.9);
+      transition: transform 0.3s ease 0s;
+
+      .menu-open & {
+        transform: translateX(0);
+      }
+    }
+  }
+  // .menu__list
+  &__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    column-gap: rem(60);
+    row-gap: rem(10);
+    @media (max-width: $tablet2) {
+      column-gap: rem(40);
+    }
+    @media (max-width: $mobile) {
+      flex-wrap: nowrap;
+      flex-direction: column;
+      align-items: flex-start;
+      row-gap: rem(30);
+      height: 100%;
+      overflow: auto;
+    }
+  }
+  // .menu__item
+  &__item {
+  }
+  // .menu__link
+  &__link {
+    font-weight: 600;
+    font-size: rem(13);
+    text-transform: uppercase;
+    color: $white;
+    transition: color 0.3s ease 0s;
+
+    &._navigator-active {
+      color: $accent2;
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        color: $accent2;
+      }
+    }
+
+    @media (max-width: $mobile) {
+      font-size: rem(18);
+    }
+  }
+}
+.icon-menu {
+}
+
+//====================================================================================================
+
+//Burger
+
+.icon-menu {
+  display: none;
+  @media (max-width: $mobile) {
+    display: block;
+    position: relative;
+    width: rem(30);
+    height: rem(18);
+    cursor: pointer;
+    z-index: 5;
+    span,
+    &::before,
+    &::after {
+      content: '';
+      transition: all 0.3s ease 0s;
+      right: 0;
+      position: absolute;
+      width: 100%;
+      height: rem(2);
+      background-color: $white;
+    }
+    &::before {
+      top: 0;
+    }
+    &::after {
+      bottom: 0;
+    }
+    span {
+      top: calc(50% - rem(1));
+    }
+    .menu-open & {
+      span {
+        width: 0;
+      }
+      &::before,
+      &::after {
+      }
+      &::before {
+        top: calc(50% - rem(1));
+        transform: rotate(-45deg);
+      }
+      &::after {
+        bottom: calc(50% - rem(1));
+        transform: rotate(45deg);
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+// Заголовки, общие БЄМ блоки и проче...
+.h1 {
+  font-weight: 700;
+  font-size: rem(48);
+  line-height: math.div(58, 48);
+  text-transform: uppercase;
+
+  @media (max-width: $laptop) {
+    font-size: rem(42);
+    line-height: math.div(52, 42);
+  }
+
+  @media (max-width: $tablet2) {
+    font-size: rem(36);
+    line-height: math.div(46, 36);
+  }
+
+  @media (max-width: $mobile) {
+    font-size: rem(28);
+    line-height: math.div(38, 28);
+  }
+}
+
+.h2 {
+  font-weight: 800;
+  font-size: 36px;
+  line-height: math.div(40, 36);
+  text-transform: uppercase;
+  color: $white;
+  @media (max-width: $laptop) {
+    font-size: 32px;
+    line-height: math.div(36, 32);
+  }
+  @media (max-width: $tablet2) {
+    font-size: rem(28);
+    line-height: math.div(32, 28);
+  }
+  @media (max-width: $mobile) {
+    font-size: rem(24);
+    line-height: math.div(28, 24);
+  }
+}
+
+.accent-text {
+  color: $accent;
+}
+
+//========================================================================================================================================================
+
+body [data-aos^='fade-up'] {
+  transform: translate3d(0, 30px, 0);
+}

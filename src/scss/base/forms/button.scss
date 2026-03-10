@@ -1,0 +1,77 @@
+//<BUTTONS (a.btn+tab)>
+// Снипет (HTML): btn
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: rem(183);
+  min-height: rem(43);
+  padding: rem(12) rem(10) rem(8);
+  border: rem(1) solid;
+  border-radius: rem(4);
+  font-size: rem(13);
+  line-height: math.div(16, 13);
+  text-transform: uppercase;
+  text-align: center;
+  transition: 0.3s ease 0s;
+  transition-property:
+    background-color,
+    border-color transform,
+    box-shadow;
+
+  &--accent {
+    border-color: $white;
+    background-color: $accent;
+    color: $white;
+
+    @media (any-hover: hover) {
+      &:hover {
+        background-color: darken($accent, 10%);
+        box-shadow: 0 4px 12px rgba($accent, 0.3);
+      }
+    }
+
+    &:active {
+      background-color: darken($accent, 15%);
+      box-shadow: none;
+    }
+  }
+
+  &--secondary {
+    border-color: $gray;
+    background-color: $white;
+
+    @media (any-hover: hover) {
+      &:hover {
+        box-shadow: inset 0 0 0 1px $gray;
+      }
+    }
+  }
+
+  &--file {
+    gap: rem(10);
+    border-width: rem(2);
+    border-color: $accent;
+    cursor: pointer;
+
+    &::before {
+      content: '';
+      display: block;
+      flex: none;
+      width: rem(18);
+      height: rem(20);
+      background-image: url(../img/icons/icon-btn-file.svg);
+      background-repeat: no-repeat;
+      background-position: center center;
+      background-size: contain;
+    }
+
+    @media (any-hover: hover) {
+      &:hover {
+        box-shadow: inset 0 0 0 1px $accent;
+      }
+    }
+  }
+}

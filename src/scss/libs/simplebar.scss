@@ -1,0 +1,25 @@
+.simplebar-track {
+  border-radius: 3px;
+  background-color: #3d4050;
+
+  &.simplebar-vertical {
+    width: 7px;
+  }
+}
+
+.simplebar-scrollbar {
+  &::before {
+    border-radius: 3px;
+  }
+
+  &.simplebar-visible {
+    &::before {
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      opacity: 1;
+      background-color: #3e9cdc;
+    }
+  }
+}
